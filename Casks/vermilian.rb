@@ -1,8 +1,8 @@
 cask "vermilian" do
-  version "1.8.0"
-  sha256 "b37ed4c0848f89433eadee3179e498e9284893d29e20db04ec61aa6a380e72b1"
+  version "1.8.1"
+  sha256 "c7ed1a9a940a1771865d3ad08033a07bb3c7044cccee2f05812759d93d765556"
 
-  url "https://github.com/kevinpinscoe/vermilian/releases/download/v1.8.0/Vermilian-1.8.0-arm64.dmg"
+  url "https://github.com/kevinpinscoe/vermilian/releases/download/v1.8.1/Vermilian-1.8.1-arm64.dmg"
   name "Vermilian"
   desc "monday.com-style desktop client for self-hosted JetBrains YouTrack"
   homepage "https://github.com/kevinpinscoe/vermilian"
